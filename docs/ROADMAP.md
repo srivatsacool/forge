@@ -1,6 +1,8 @@
 # FORGE Roadmap — Phase 2 Future Architecture
 
-FORGE v1 ships with a complete, deterministic pure-Python procurement engine (`forge_server.domain`), authoritative FastAPI + SQLite WAL / PostgreSQL runtime (`forge_server.api`), pure-Python controlled workflow & transactional submission service (`forge_server.workflow`), and a direct **Gemini `v1` REST API** read-only decision analyst (`forge_server.ai`).
+FORGE v1 ships with:
+- A deterministic TypeScript simulation core (`web/simulation`) and hardened **Cloudflare Worker edge proxy** (`worker/index.ts`) calling Google's **Gemini Decisions API (`v1beta/decisions`, `gemini-decision-1`, 0 output tokens)**;
+- An optional pure-Python procurement engine (`server/forge_server/domain`), authoritative FastAPI + SQLite WAL / PostgreSQL runtime (`server/forge_server/api`), controlled workflow & transactional submission service (`server/forge_server/workflow`), and companion Gemini Decisions API analyst (`server/forge_server/ai`).
 
 The capabilities below are intentionally deferred to **Phase 2** so v1 stays lean, deterministic, zero-cost by default, and easy to verify.
 
@@ -48,5 +50,5 @@ The capabilities below are intentionally deferred to **Phase 2** so v1 stays lea
 
 ## 3. Multi-Tier Model Routing & Replay Comparison (Future)
 
-- Keep Direct Gemini `v1` (`server/forge_server/ai/gemini_client.py`) as the primary lightweight decision analyst.
+- Keep Google's **Gemini Decisions API (`v1beta/decisions`, `gemini-decision-1`)** as the primary zero-output-token decision analyst across both the Cloudflare Worker edge proxy (`worker/index.ts`) and Python companion backend (`server/forge_server/ai/gemini_client.py`).
 - Optionally add multi-tier routing (fast model for bulletin entity extraction, analysis model for summarizing alternatives, reasoning model for multi-material crisis conflicts) with a replayable model-comparison runner using recorded evidence snapshots without resubmitting orders.

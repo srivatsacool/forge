@@ -1,14 +1,37 @@
 {
   "name": "forge",
+  "description": "FORGE — 3D Procurement Simulator powered by a deterministic engine and Gemini Decision LLM (gemini-decision-1) on Cloudflare Workers.",
+  "license": "MIT",
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "homepage": "https://forge.buildsrivatsa.qzz.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srivatsacool/forge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/srivatsacool/forge/issues"
+  },
+  "keywords": [
+    "procurement",
+    "supply-chain",
+    "3d-simulation",
+    "threejs",
+    "decision-llm",
+    "gemini",
+    "cloudflare-workers"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
   "packageManager": "pnpm@10.33.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "lint": "eslint web contracts tests --max-warnings 0",
+    "lint": "eslint web contracts tests worker --max-warnings 0",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test"

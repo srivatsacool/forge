@@ -29,6 +29,7 @@ test-results/
 playwright-report/
 *.log
 
-# Heavy Video Renders & Local Machine Reports
+# Heavy Video Renders & Local Machine Reports / Dev Capture Scripts
 brag-output/
 reports/
+tools/art/

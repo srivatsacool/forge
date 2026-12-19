@@ -24,7 +24,7 @@ All external 3D mesh files are free-edition GLB assets retrieved from [Polyfork]
 | `yard-terminal-tractor-4dd4b7` | Yard shunter | 2873 | 2.84 × 3.956 × 4.97 | Yard Terminal Tractor by Polyfork (https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7), CC BY 4.0 |
 
 ## Fonts
-- **Inter Variable** (`@fontsource-variable/inter`): SIL Open Font License 1.1 (`/Inter-LICENSE.txt`).
+- **Inter Variable** (`@fontsource-variable/inter`): SIL Open Font License 1.1 ([Inter-LICENSE.txt](../Inter-LICENSE.txt)).
 
 ## Procedural Three.js Assemblies
 Original parametric geometries authored in TypeScript/Three.js under `web/visual/scene/` for exact mechanical fits, exploded component axes, and architectural cutaway.
