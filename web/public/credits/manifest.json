@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T19:08:46.140Z",
+  "paidGenerationSpendUsd": 0,
+  "licenseNote": "All downloaded models are free-edition Polyfork GLB assets verified before download. Credits and licenses are exposed in the in-app Credits drawer and web/public/credits/manifest.json.",
+  "assets": [
+    {
+      "assetId": "roller-conveyor-run-738ae2",
+      "name": "Roller Conveyor Run",
+      "purpose": "Recirculating line",
+      "designInstruction": "Align to pump footprint. Rotate rollers with belt speed.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/roller-conveyor-run-738ae2",
+      "downloadUrl": "https://polyfork.dev/cdn/roller-conveyor-run-738ae2.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Roller Conveyor Run by Polyfork (https://polyfork.dev/asset/roller-conveyor-run-738ae2), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/roller-conveyor-run-738ae2.glb",
+      "sha256": "38fe3bed4260cd9d75aaa947b211fe78fefeeb9cd93d5566cd6a664ca7638089",
+      "bytes": 123972,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 704,
+      "meshCount": 21,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [
+        "tick"
+      ],
+      "bboxMin": [
+        -1,
+        -0.025,
+        -0.324
+      ],
+      "bboxMax": [
+        1,
+        0.887,
+        0.324
+      ],
+      "bboxSizeMetres": [
+        2,
+        0.912,
+        0.649
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Roller Conveyor Run by Polyfork (https://polyfork.dev/asset/roller-conveyor-run-738ae2), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "hand-stretch-film-roll-0e602d",
+      "name": "Hand Stretch Film Roll",
+      "purpose": "Dwindling film",
+      "designInstruction": "Use as silhouette reference. Author larger industrial pack separately if needed.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/hand-stretch-film-roll-0e602d",
+      "downloadUrl": "https://polyfork.dev/cdn/hand-stretch-film-roll-0e602d.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Hand Stretch Film Roll by Polyfork (https://polyfork.dev/asset/hand-stretch-film-roll-0e602d), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/hand-stretch-film-roll-0e602d.glb",
+      "sha256": "1c0eeec8ad354074b0a1b81925377eb63aac277d7e71dc951ffe12bb13401679",
+      "bytes": 92172,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 792,
+      "meshCount": 4,
+      "materials": [
+        "unnamed",
+        "film-roll",
+        "film-clear"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.355,
+        0,
+        -0.272
+      ],
+      "bboxMax": [
+        0.355,
+        0.25,
+        0.272
+      ],
+      "bboxSizeMetres": [
+        0.71,
+        0.25,
+        0.545
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Hand Stretch Film Roll by Polyfork (https://polyfork.dev/asset/hand-stretch-film-roll-0e602d), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "pallet-stretch-wrapper-8723a6",
+      "name": "Pallet Stretch Wrapper",
+      "purpose": "Packing cell",
+      "designInstruction": "Animate only while film is available.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/pallet-stretch-wrapper-8723a6",
+      "downloadUrl": "https://polyfork.dev/cdn/pallet-stretch-wrapper-8723a6.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Pallet Stretch Wrapper by Polyfork (https://polyfork.dev/asset/pallet-stretch-wrapper-8723a6), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/pallet-stretch-wrapper-8723a6.glb",
+      "sha256": "f445ecb919410b67cef2dd726ddd64becb22c4caf7032386aeb7392e5ea8c9a5",
+      "bytes": 108744,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 844,
+      "meshCount": 5,
+      "materials": [
+        "body",
+        "film"
+      ],
+      "animationClips": [
+        "tick"
+      ],
+      "bboxMin": [
+        -0.809,
+        -0.33,
+        -1.275
+      ],
+      "bboxMax": [
+        0.809,
+        2.6,
+        1.425
+      ],
+      "bboxSizeMetres": [
+        1.618,
+        2.93,
+        2.7
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Pallet Stretch Wrapper by Polyfork (https://polyfork.dev/asset/pallet-stretch-wrapper-8723a6), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "packing-bench-302f02",
+      "name": "Packing Bench",
+      "purpose": "Operator station",
+      "designInstruction": "Add scanner, carton and small amber lamp.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/packing-bench-302f02",
+      "downloadUrl": "https://polyfork.dev/cdn/packing-bench-302f02.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Packing Bench by Polyfork (https://polyfork.dev/asset/packing-bench-302f02), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/packing-bench-302f02.glb",
+      "sha256": "9a744e8979626dc58d69e98dd0145bb6b09d8600ed5205ec2b727c6b937e1415",
+      "bytes": 74948,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 642,
+      "meshCount": 2,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.9,
+        -0.235,
+        -0.468
+      ],
+      "bboxMax": [
+        0.9,
+        2,
+        0.45
+      ],
+      "bboxSizeMetres": [
+        1.8,
+        2.235,
+        0.917
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Packing Bench by Polyfork (https://polyfork.dev/asset/packing-bench-302f02), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "pallet-racking-bay-bf8fc7",
+      "name": "Pallet Racking Bay",
+      "purpose": "Raw inventory",
+      "designInstruction": "Navy uprights, orange crossbeams.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/pallet-racking-bay-bf8fc7",
+      "downloadUrl": "https://polyfork.dev/cdn/pallet-racking-bay-bf8fc7.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Pallet Racking Bay by Polyfork (https://polyfork.dev/asset/pallet-racking-bay-bf8fc7), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/pallet-racking-bay-bf8fc7.glb",
+      "sha256": "100a96eefbd02cc427f4b3d2cbff5e41ef703fd3565a51f2922db5099900c053",
+      "bytes": 82504,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 712,
+      "meshCount": 1,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -1.475,
+        0,
+        -0.571
+      ],
+      "bboxMax": [
+        1.475,
+        2.2,
+        0.571
+      ],
+      "bboxSizeMetres": [
+        2.95,
+        2.2,
+        1.142
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Pallet Racking Bay by Polyfork (https://polyfork.dev/asset/pallet-racking-bay-bf8fc7), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "timber-eur-pallet-a1f655",
+      "name": "Timber EUR Pallet",
+      "purpose": "Pallet stack",
+      "designInstruction": "Instance at rack slots and docks.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/timber-eur-pallet-a1f655",
+      "downloadUrl": "https://polyfork.dev/cdn/timber-eur-pallet-a1f655.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Timber EUR Pallet by Polyfork (https://polyfork.dev/asset/timber-eur-pallet-a1f655), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/timber-eur-pallet-a1f655.glb",
+      "sha256": "569c501c7d12dc0c3f85bd602d33901beea689cbe874cb1f8ec05356faa8a300",
+      "bytes": 94364,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 816,
+      "meshCount": 1,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.6,
+        0,
+        -0.6
+      ],
+      "bboxMax": [
+        0.6,
+        0.144,
+        0.6
+      ],
+      "bboxSizeMetres": [
+        1.2,
+        0.144,
+        1.2
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Timber EUR Pallet by Polyfork (https://polyfork.dev/asset/timber-eur-pallet-a1f655), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "reach-truck-40830f",
+      "name": "Reach Truck",
+      "purpose": "Warehouse vehicle",
+      "designInstruction": "Keep a clear travel lane and functional fork lift.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/reach-truck-40830f",
+      "downloadUrl": "https://polyfork.dev/cdn/reach-truck-40830f.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Reach Truck by Polyfork (https://polyfork.dev/asset/reach-truck-40830f), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/reach-truck-40830f.glb",
+      "sha256": "4bf25d2fd6c9b8617b84d017bfc26b9c934f11eede4084facd2dd34eae923d6e",
+      "bytes": 209072,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 1794,
+      "meshCount": 5,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.67,
+        -0.15,
+        -1.477
+      ],
+      "bboxMax": [
+        0.67,
+        3.55,
+        1.477
+      ],
+      "bboxSizeMetres": [
+        1.34,
+        3.7,
+        2.953
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Reach Truck by Polyfork (https://polyfork.dev/asset/reach-truck-40830f), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "forklift-operator-746575",
+      "name": "Forklift Operator",
+      "purpose": "Staff",
+      "designInstruction": "Check rig, clips and scale before seating.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/forklift-operator-746575",
+      "downloadUrl": "https://polyfork.dev/cdn/forklift-operator-746575.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Forklift Operator by Polyfork (https://polyfork.dev/asset/forklift-operator-746575), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/forklift-operator-746575.glb",
+      "sha256": "94965f4a680538b071c227efc3d6f957ab46d66ad982446af37c92f0fdab52de",
+      "bytes": 1453836,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 4988,
+      "meshCount": 8,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "bboxMin": [
+        -0.896,
+        0,
+        -0.195
+      ],
+      "bboxMax": [
+        0.896,
+        1.777,
+        0.195
+      ],
+      "bboxSizeMetres": [
+        1.792,
+        1.777,
+        0.391
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Forklift Operator by Polyfork (https://polyfork.dev/asset/forklift-operator-746575), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "autonomous-mobile-robot-0d4a64",
+      "name": "Autonomous Mobile Robot",
+      "purpose": "Mobile robot",
+      "designInstruction": "Yield to occupied crossings.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64",
+      "downloadUrl": "https://polyfork.dev/cdn/autonomous-mobile-robot-0d4a64.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Autonomous Mobile Robot by Polyfork (https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/autonomous-mobile-robot-0d4a64.glb",
+      "sha256": "781716d468781f7aafc46d73a8a6b80a6746f22b08b89cc5b36f0836c4ee8337",
+      "bytes": 214896,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 1870,
+      "meshCount": 5,
+      "materials": [
+        "amr-body",
+        "status-lens"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.4,
+        -0.11,
+        -0.4
+      ],
+      "bboxMax": [
+        0.4,
+        0.35,
+        0.4
+      ],
+      "bboxSizeMetres": [
+        0.8,
+        0.46,
+        0.8
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Autonomous Mobile Robot by Polyfork (https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "loading-dock-face-run-dd81d7",
+      "name": "Loading Dock Face Run",
+      "purpose": "Receiving",
+      "designInstruction": "Match trailer height and front-left doors.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/loading-dock-face-run-dd81d7",
+      "downloadUrl": "https://polyfork.dev/cdn/loading-dock-face-run-dd81d7.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Loading Dock Face Run by Polyfork (https://polyfork.dev/asset/loading-dock-face-run-dd81d7), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/loading-dock-face-run-dd81d7.glb",
+      "sha256": "0484db601c115c7f901975699a1c03d9cb005d72453e3173ebbbf38d3f858041",
+      "bytes": 4368,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 27,
+      "meshCount": 1,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -2,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        2,
+        1.2,
+        0.3
+      ],
+      "bboxSizeMetres": [
+        4,
+        1.2,
+        0.6
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Loading Dock Face Run by Polyfork (https://polyfork.dev/asset/loading-dock-face-run-dd81d7), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "dock-traffic-light-7ccd77",
+      "name": "Dock Traffic Light",
+      "purpose": "Dock light",
+      "designInstruction": "Bind color and icon to real status.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/dock-traffic-light-7ccd77",
+      "downloadUrl": "https://polyfork.dev/cdn/dock-traffic-light-7ccd77.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Dock Traffic Light by Polyfork (https://polyfork.dev/asset/dock-traffic-light-7ccd77), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/dock-traffic-light-7ccd77.glb",
+      "sha256": "641c9d4985ec8f054702838e3ccb355e605711385d8e5d61f9da6ee4a1df1117",
+      "bytes": 68640,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 590,
+      "meshCount": 1,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -0.084,
+        1.8,
+        -0.085
+      ],
+      "bboxMax": [
+        0.084,
+        2.171,
+        0.085
+      ],
+      "bboxSizeMetres": [
+        0.168,
+        0.371,
+        0.17
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Dock Traffic Light by Polyfork (https://polyfork.dev/asset/dock-traffic-light-7ccd77), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "warehouse-roof-bay-c8aa9a",
+      "name": "Warehouse Roof Bay",
+      "purpose": "Roof",
+      "designInstruction": "Repeat, add sawtooth clerestory, cut away front.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a",
+      "downloadUrl": "https://polyfork.dev/cdn/warehouse-roof-bay-c8aa9a.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Warehouse Roof Bay by Polyfork (https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/warehouse-roof-bay-c8aa9a.glb",
+      "sha256": "07b7ca49a31202f62ec5c1ec6c2a065268203f71874d4c7b58534a563b7d4d78",
+      "bytes": 108724,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 940,
+      "meshCount": 2,
+      "materials": [
+        "unnamed",
+        "rooflight-frosted"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -2,
+        9,
+        -2
+      ],
+      "bboxMax": [
+        2,
+        10.132,
+        2
+      ],
+      "bboxSizeMetres": [
+        4,
+        1.132,
+        4
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Warehouse Roof Bay by Polyfork (https://polyfork.dev/asset/warehouse-roof-bay-c8aa9a), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    },
+    {
+      "assetId": "yard-terminal-tractor-4dd4b7",
+      "name": "Yard Terminal Tractor",
+      "purpose": "Yard shunter",
+      "designInstruction": "Use in yard. Use a road box truck for intercity shipments.",
+      "status": "acquired",
+      "sourceUrl": "https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7",
+      "downloadUrl": "https://polyfork.dev/cdn/yard-terminal-tractor-4dd4b7.glb",
+      "author": "Polyfork",
+      "provider": "Polyfork",
+      "retrievalDate": "2026-12-18T19:08:46.140Z",
+      "license": "Mesh files (GLB, FBX, USD, OBJ): CC BY 4.0 with the line in `credit`, or the Polyfork licence with no credit and no redistribution, your choice. The .mjs source and the HD edition: Polyfork licence only, commercial use, no attribution, no redistribution. https://polyfork.dev/licensing",
+      "attribution": "Yard Terminal Tractor by Polyfork (https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7), CC BY 4.0",
+      "changes": "Loaded unmodified at runtime; scaled/positioned via scene transforms and material overrides where noted.",
+      "localPath": "/models/yard-terminal-tractor-4dd4b7.glb",
+      "sha256": "bfd0a820a6e9f41b6ce9e1343fb0d7026868710bc483914bb916a9cdb7d28d4b",
+      "bytes": 328424,
+      "contentType": "model/gltf-binary",
+      "units": "metres (glTF 2.0 Y-up)",
+      "correctionTransform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pivots": "Origin per glTF root; grounded at runtime via Box3 min.y alignment.",
+      "triangleCount": 2873,
+      "meshCount": 5,
+      "materials": [
+        "unnamed"
+      ],
+      "animationClips": [],
+      "bboxMin": [
+        -1.54,
+        -0.476,
+        -2.527
+      ],
+      "bboxMax": [
+        1.3,
+        3.48,
+        2.443
+      ],
+      "bboxSizeMetres": [
+        2.84,
+        3.956,
+        4.97
+      ],
+      "fallback": "Procedural Three.js low-poly substitute with matching footprint and pivot hierarchy.",
+      "credit": "Yard Terminal Tractor by Polyfork (https://polyfork.dev/asset/yard-terminal-tractor-4dd4b7), CC BY 4.0",
+      "licenseShort": "CC BY 4.0 (Polyfork Low-Poly GLB)",
+      "licenseUrl": "https://polyfork.dev/licensing",
+      "kit": "warehouse-and-logistics-activity-f7e79d",
+      "edition": "free-low-poly"
+    }
+  ],
+  "proceduralAssets": [
+    {
+      "assetId": "proc-torrent-p100-pump",
+      "name": "TORRENT P100 Centrifugal Water Pump (Named Explodable Assembly)",
+      "purpose": "Hero pump on assembly conveyor and exploded component inspection (01, 02, 05)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original (MIT / FORGE workspace)",
+      "hierarchy": [
+        "root",
+        "base",
+        "volute",
+        "gasket",
+        "impeller",
+        "shaft",
+        "bearingA",
+        "bearingB",
+        "motor",
+        "motorCover"
+      ],
+      "units": "metres (scaled 1.55m length on conveyor, 1:1 exploded in component view)",
+      "notes": "Exact lathe/extrude orange flanged volute with 8 bolt holes, ribbed graphite motor with terminal box, coaxial bearings, impeller, black steel base."
+    },
+    {
+      "assetId": "proc-factory-shell-cutaway",
+      "name": "FORGE 36x24m Sawtooth Cutaway Factory Building",
+      "purpose": "Main factory architecture matching 01-factory.png & reusable in 03/04/05",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "dimensionsMetres": [
+        36,
+        10.5,
+        24
+      ],
+      "notes": "6-bay white sawtooth northlight roof with glazing, #FF7900 safety-orange roof fascia and dock canopies, front-left loading doors, cutaway front-right walls, crisp /// FORGE architectural wall sign, concrete floor with safety aisle markings."
+    },
+    {
+      "assetId": "proc-six-axis-robot-arm",
+      "name": "Orange Articulated 6-Axis Assembly Robot Arm",
+      "purpose": "Dual assembly robots along conveyor line (01, 05)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "pivots": [
+        "baseTurret (Y)",
+        "shoulderJoint (Z)",
+        "elbowJoint (Z)",
+        "wristJoint (Z)",
+        "gripperClaws"
+      ],
+      "notes": "Joint-limited kinematic animation synchronized with conveyor cycles; halts when blocked."
+    },
+    {
+      "assetId": "proc-industrial-film-rolls",
+      "name": "Industrial Packaging Film Rolls on Timber Pallets",
+      "purpose": "Visible dwindling film stock next to packaging station (01, 02, 05)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "notes": "Translucent pearl-white wound film cylinders with cardboard cores on pallets; visible roll count reflects live film inventory."
+    },
+    {
+      "assetId": "proc-box-truck-forge",
+      "name": "Orange Rigid Cargo Box Truck",
+      "purpose": "Loading dock freight truck (01) and regional route freight (03, 04, 05)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "notes": "Two-axle cab + ribbed orange box trailer with rotating wheel groups, positioned flush with front-left dock bay."
+    },
+    {
+      "assetId": "proc-forklift-counterbalance",
+      "name": "Yellow Counterbalance Forklift with Pallet Load",
+      "purpose": "Active foreground warehouse transport (01, 05)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "notes": "Supplements Polyfork reach-truck with classic yellow safety-cage counterbalance forklift carrying shrink-wrapped cartons."
+    },
+    {
+      "assetId": "proc-faceted-site-landscape",
+      "name": "Low-Poly Faceted Trees, Shrubs, Asphalt Road & Crosswalk",
+      "purpose": "Warm diorama perimeter around factory yard (01) and regional terrain motif (03, 04)",
+      "author": "FORGE Visual Worker (Procedural Three.js)",
+      "license": "Project original",
+      "notes": "Instanced faceted icosahedron foliage canopies in warm golden-olive greens, asphalt loop with crosswalk stripes and directional arrows."
+    }
+  ]
+}

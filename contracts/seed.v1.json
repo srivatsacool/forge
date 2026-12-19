@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "seed": 1005,
+  "target": 100,
+  "start": 5,
+  "budget": 20000000,
+  "timeZone": "Asia/Kolkata",
+  "days": 5,
+  "shiftStart": "08:00",
+  "slotMinutes": 24,
+  "slotsPerShift": 20,
+  "policy": {
+    "version": 1,
+    "autoLimit": 5000000,
+    "riseLimitPct": 10,
+    "urgent": false,
+    "allowLate": true
+  },
+  "bom": [
+    {
+      "id": "bearing",
+      "name": "Bearings",
+      "perPump": 2,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "bearing",
+      "lastPrice": 24000
+    },
+    {
+      "id": "steel",
+      "name": "Steel base",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "blank",
+      "lastPrice": 50000
+    },
+    {
+      "id": "film",
+      "name": "Packaging film",
+      "perPump": 4000,
+      "packSize": 100000,
+      "unit": "mm",
+      "packName": "100 m roll",
+      "lastPrice": 120000
+    },
+    {
+      "id": "gasket",
+      "name": "Gasket",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "gasket",
+      "lastPrice": 8000
+    },
+    {
+      "id": "paint",
+      "name": "Orange paint",
+      "perPump": 500,
+      "packSize": 20000,
+      "unit": "mL",
+      "packName": "20 L drum",
+      "lastPrice": 600000
+    },
+    {
+      "id": "motor",
+      "name": "Motor",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "kit",
+      "lastPrice": 280000
+    },
+    {
+      "id": "impeller",
+      "name": "Impeller",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "kit",
+      "lastPrice": 65000
+    },
+    {
+      "id": "housing",
+      "name": "Housing",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "kit",
+      "lastPrice": 95000
+    },
+    {
+      "id": "fasteners",
+      "name": "Fasteners",
+      "perPump": 1,
+      "packSize": 1,
+      "unit": "pc",
+      "packName": "kit",
+      "lastPrice": 15000
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "axismotion",
+      "name": "AxisMotion",
+      "material": "bearing",
+      "preferred": true,
+      "price": 24000,
+      "leadMinutes": 1440,
+      "reliability": 98,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 240,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "rotexa-industrial",
+      "name": "Rotexa Industrial",
+      "material": "bearing",
+      "preferred": false,
+      "price": 21500,
+      "leadMinutes": 5760,
+      "reliability": 89,
+      "risk": "medium",
+      "quality": 98,
+      "approved": true,
+      "capacity": 240,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "primespindle",
+      "name": "PrimeSpindle",
+      "material": "bearing",
+      "preferred": false,
+      "price": 27000,
+      "leadMinutes": 120,
+      "reliability": 99,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 240,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "ferropeak",
+      "name": "FerroPeak",
+      "material": "steel",
+      "preferred": true,
+      "price": 50000,
+      "leadMinutes": 1440,
+      "reliability": 96,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "alloybridge",
+      "name": "AlloyBridge",
+      "material": "steel",
+      "preferred": false,
+      "price": 54000,
+      "leadMinutes": 2880,
+      "reliability": 98,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "ironvale",
+      "name": "IronVale",
+      "material": "steel",
+      "preferred": false,
+      "price": 46000,
+      "leadMinutes": 7200,
+      "reliability": 85,
+      "risk": "medium",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "flexora",
+      "name": "Flexora",
+      "material": "film",
+      "preferred": true,
+      "price": 120000,
+      "leadMinutes": 1440,
+      "reliability": 94,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 6,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "wrapnest",
+      "name": "WrapNest",
+      "material": "film",
+      "preferred": false,
+      "price": 125000,
+      "leadMinutes": 2880,
+      "reliability": 98,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 6,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "polytrail",
+      "name": "PolyTrail",
+      "material": "film",
+      "preferred": false,
+      "price": 105000,
+      "leadMinutes": 5760,
+      "reliability": 86,
+      "risk": "medium",
+      "quality": 98,
+      "approved": true,
+      "capacity": 6,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "sealcraft",
+      "name": "SealCraft",
+      "material": "gasket",
+      "preferred": true,
+      "price": 8000,
+      "leadMinutes": 1440,
+      "reliability": 97,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "elastix",
+      "name": "Elastix",
+      "material": "gasket",
+      "preferred": false,
+      "price": 7200,
+      "leadMinutes": 4320,
+      "reliability": 90,
+      "risk": "medium",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "hydroseal",
+      "name": "HydroSeal",
+      "material": "gasket",
+      "preferred": false,
+      "price": 9500,
+      "leadMinutes": 120,
+      "reliability": 99,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 120,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "chromaforge",
+      "name": "Chromaforge",
+      "material": "paint",
+      "preferred": true,
+      "price": 600000,
+      "leadMinutes": 1440,
+      "reliability": 97,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 2,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "coatsphere",
+      "name": "CoatSphere",
+      "material": "paint",
+      "preferred": false,
+      "price": 560000,
+      "leadMinutes": 4320,
+      "reliability": 92,
+      "risk": "medium",
+      "quality": 98,
+      "approved": true,
+      "capacity": 2,
+      "moq": 1,
+      "specValid": true
+    },
+    {
+      "id": "durashield",
+      "name": "Durashield",
+      "material": "paint",
+      "preferred": false,
+      "price": 640000,
+      "leadMinutes": 120,
+      "reliability": 99,
+      "risk": "low",
+      "quality": 98,
+      "approved": true,
+      "capacity": 2,
+      "moq": 1,
+      "specValid": true
+    }
+  ],
+  "presets": {
+    "film": {
+      "film": 160000
+    },
+    "bearing": {
+      "bearing": 80
+    },
+    "steel": {
+      "steel": 40
+    },
+    "paint": {
+      "paint": null
+    },
+    "gasket": {
+      "gasket": 40
+    },
+    "monsoon": {
+      "film": 160000,
+      "bearing": 80,
+      "steel": 40,
+      "paint": null,
+      "gasket": 40
+    }
+  },
+  "paintImport": {
+    "rawValue": 40,
+    "rawUnit": "units",
+    "previousUnit": "drums"
+  },
+  "gasketOrder": {
+    "supplierId": "sealcraft",
+    "packs": 60,
+    "orderedAt": -115,
+    "eta": 1325,
+    "source": "manual"
+  },
+  "steelShock": 61000,
+  "floodLeadMinutes": 5760
+}

@@ -1,0 +1,1143 @@
+/* ── FORGE Decision AI UI Stylesheet ───────────────────────────────────────
+ * Visual language: dark industrial control room (#0e121a) with FORGE orange
+ * (#ff7900), mint teal (#52e7cb), amber (#ffb629), danger (#ef5252), and a
+ * crisp violet-indigo AI signature (#a78bfa / #7c5cff) so users immediately
+ * recognize where Decision AI is reasoning, scoring, or enforcing guardrails.
+ * ────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  --forge-ai-surface: #0e121a;
+  --forge-ai-surface-elevated: rgba(18, 22, 34, 0.94);
+  --forge-ai-surface-muted: rgba(255, 255, 255, 0.035);
+  --forge-ai-violet: #a78bfa;
+  --forge-ai-violet-bright: #c4b5fd;
+  --forge-ai-indigo: #7c5cff;
+  --forge-ai-violet-bg: rgba(124, 92, 255, 0.14);
+  --forge-ai-violet-border: rgba(167, 139, 250, 0.34);
+  --forge-ai-teal: #52e7cb;
+  --forge-ai-teal-text: #99f3e2;
+  --forge-ai-teal-bg: rgba(82, 231, 203, 0.1);
+  --forge-ai-teal-border: rgba(82, 231, 203, 0.32);
+  --forge-ai-orange: #ff7900;
+  --forge-ai-amber: #ffb629;
+  --forge-ai-amber-text: #ffd685;
+  --forge-ai-amber-bg: rgba(255, 182, 41, 0.11);
+  --forge-ai-amber-border: rgba(255, 182, 41, 0.34);
+  --forge-ai-danger: #ef5252;
+  --forge-ai-danger-text: #fca5a5;
+  --forge-ai-danger-bg: rgba(239, 82, 82, 0.12);
+  --forge-ai-danger-border: rgba(239, 82, 82, 0.36);
+  --forge-ai-text: #f4f6fa;
+  --forge-ai-text-soft: #d5dce8;
+  --forge-ai-text-muted: #aeb8ca;
+  --forge-ai-hairline: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Main Decisions Glass Panel ─────────────────────────────────────────── */
+
+.forge-ai-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background:
+    linear-gradient(135deg, rgba(124, 92, 255, 0.12) 0%, rgba(14, 18, 26, 0.94) 46%, rgba(82, 231, 203, 0.07) 100%);
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  color: var(--forge-ai-text);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.forge-ai-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  min-width: 0;
+}
+
+.forge-ai-engine-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background: var(--forge-ai-violet-bg);
+  color: var(--forge-ai-violet-bright);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-engine-pill.is-gemini {
+  border-color: rgba(167, 139, 250, 0.5);
+  background: linear-gradient(90deg, rgba(124, 92, 255, 0.28), rgba(82, 231, 203, 0.16));
+  color: #ede9fe;
+}
+
+.forge-ai-engine-pill.is-deterministic {
+  border-color: var(--forge-ai-teal-border);
+  background: var(--forge-ai-teal-bg);
+  color: var(--forge-ai-teal-text);
+}
+
+.forge-ai-verdict {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--forge-ai-text);
+  min-width: 0;
+}
+
+.forge-ai-why {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--forge-ai-text-soft);
+  min-width: 0;
+}
+
+/* ── Without vs With Decision AI Compare Strip ──────────────────────────── */
+
+.forge-ai-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+}
+
+.forge-ai-compare > * {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: var(--forge-ai-surface-muted);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--forge-ai-text-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-compare .is-naive {
+  border-color: var(--forge-ai-danger-border);
+  background: var(--forge-ai-danger-bg);
+  color: var(--forge-ai-danger-text);
+}
+
+.forge-ai-compare .is-ai {
+  border-color: var(--forge-ai-teal-border);
+  background: var(--forge-ai-teal-bg);
+  color: var(--forge-ai-teal-text);
+}
+
+.forge-ai-delta-pill {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--forge-ai-teal-border);
+  background: rgba(82, 231, 203, 0.16);
+  color: #e6fff9;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── 3-Tab Exact Calculation Inspector ──────────────────────────────────── */
+
+.forge-ai-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: rgba(8, 10, 16, 0.56);
+  overflow-x: auto;
+  min-width: 0;
+}
+
+.forge-ai-tab {
+  flex: 1 1 0;
+  min-width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--forge-ai-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.forge-ai-tab:hover {
+  color: var(--forge-ai-text);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.forge-ai-tab.is-active {
+  color: #f5f3ff;
+  border-color: var(--forge-ai-violet-border);
+  background: var(--forge-ai-violet-bg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.forge-ai-tab:focus-visible {
+  outline: 2px solid var(--forge-ai-violet);
+  outline-offset: 2px;
+}
+
+/* ── Demand Math Equation Chain ─────────────────────────────────────────── */
+
+.forge-ai-eq-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: rgba(8, 11, 17, 0.65);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-eq-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.045);
+  color: var(--forge-ai-text);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-eq-chip span,
+.forge-ai-eq-chip small {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--forge-ai-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.forge-ai-eq-op {
+  color: var(--forge-ai-violet-bright);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0 2px;
+  user-select: none;
+}
+
+.forge-ai-eq-result {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background: var(--forge-ai-violet-bg);
+  color: #f5f3ff;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-eq-result span,
+.forge-ai-eq-result small {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--forge-ai-violet-bright);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── Eligibility Gates Grid ─────────────────────────────────────────────── */
+
+.forge-ai-gates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  min-width: 0;
+}
+
+.forge-ai-gate-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+  padding: 7px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: var(--forge-ai-surface-muted);
+  color: var(--forge-ai-text-soft);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-gate-chip.is-pass {
+  border-color: var(--forge-ai-teal-border);
+  background: var(--forge-ai-teal-bg);
+  color: var(--forge-ai-teal-text);
+}
+
+.forge-ai-gate-chip.is-fail {
+  border-color: var(--forge-ai-danger-border);
+  background: var(--forge-ai-danger-bg);
+  color: var(--forge-ai-danger-text);
+}
+
+/* ── 6-Factor Weighted Score Bars ───────────────────────────────────────── */
+
+.forge-ai-factors {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: rgba(8, 11, 17, 0.56);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-factor-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 148px) minmax(0, 1fr) minmax(76px, auto);
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--forge-ai-text-soft);
+}
+
+.forge-ai-factor-bar {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.forge-ai-factor-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--forge-ai-indigo), var(--forge-ai-teal));
+  transition: width 0.24s ease;
+}
+
+.forge-ai-factor-meta {
+  text-align: right;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--forge-ai-text);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-weight-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background: rgba(14, 18, 26, 0.9);
+  color: var(--forge-ai-violet-bright);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.forge-ai-weight-toggle:hover {
+  border-color: var(--forge-ai-violet-bright);
+  background: var(--forge-ai-violet-bg);
+}
+
+.forge-ai-weight-toggle button {
+  padding: 3px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--forge-ai-text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.forge-ai-weight-toggle button.is-active,
+.forge-ai-weight-toggle.is-active {
+  background: var(--forge-ai-indigo);
+  color: #ffffff;
+}
+
+/* ── Connected Mode Gemini Probabilities Box ────────────────────────────── */
+
+.forge-ai-gemini-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  background: linear-gradient(135deg, rgba(124, 92, 255, 0.13), rgba(14, 18, 26, 0.88));
+  color: var(--forge-ai-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-prob-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 148px) minmax(0, 1fr) minmax(44px, auto);
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--forge-ai-text-soft);
+}
+
+.forge-ai-prob-bar {
+  position: relative;
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.forge-ai-prob-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--forge-ai-indigo), var(--forge-ai-violet-bright));
+  transition: width 0.28s ease;
+}
+
+/* ── Policy Guardrails List ─────────────────────────────────────────────── */
+
+.forge-ai-policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.forge-ai-policy-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 8px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: var(--forge-ai-surface-muted);
+  color: var(--forge-ai-text-soft);
+  font-size: 12px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-policy-row.is-pass {
+  border-color: var(--forge-ai-teal-border);
+  background: rgba(82, 231, 203, 0.08);
+  color: var(--forge-ai-teal-text);
+}
+
+.forge-ai-policy-row.is-review {
+  border-color: var(--forge-ai-amber-border);
+  background: var(--forge-ai-amber-bg);
+  color: var(--forge-ai-amber-text);
+}
+
+.forge-ai-policy-row.is-block {
+  border-color: var(--forge-ai-danger-border);
+  background: var(--forge-ai-danger-bg);
+  color: var(--forge-ai-danger-text);
+}
+
+.forge-ai-policy-row.is-saved {
+  border-color: var(--forge-ai-violet-border);
+  background: var(--forge-ai-violet-bg);
+  color: var(--forge-ai-violet-bright);
+}
+
+/* ── Factory Decision AI Radar Banner ───────────────────────────────────── */
+
+.forge-ai-radar {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background:
+    linear-gradient(120deg, rgba(124, 92, 255, 0.16), rgba(14, 18, 26, 0.92) 60%, rgba(82, 231, 203, 0.08));
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  color: var(--forge-ai-text);
+  font-size: 12px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-catch-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 5px 8px;
+  border-radius: 7px;
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  background: rgba(124, 92, 255, 0.1);
+  color: #e9d5ff;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+/* ── Component Exact Quantity Formula Strip ─────────────────────────────── */
+
+.forge-ai-formula-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  min-width: 0;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background: rgba(14, 18, 26, 0.92);
+  color: var(--forge-ai-text-soft);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Supply Map AI Route Evaluation Card ────────────────────────────────── */
+
+.forge-ai-route-eval {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background:
+    linear-gradient(155deg, rgba(124, 92, 255, 0.14), rgba(14, 18, 26, 0.95) 55%);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.36);
+  backdrop-filter: blur(10px);
+  color: var(--forge-ai-text);
+  font-size: 12px;
+  line-height: 1.42;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Shift Scorecard ROI Block ──────────────────────────────────────────── */
+
+.forge-ai-roi-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--forge-ai-violet-border);
+  background:
+    linear-gradient(135deg, rgba(124, 92, 255, 0.15) 0%, rgba(14, 18, 26, 0.96) 52%, rgba(82, 231, 203, 0.08) 100%);
+  color: var(--forge-ai-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-roi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+}
+
+.forge-ai-roi-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--forge-ai-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-ai-roi-stat strong {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--forge-ai-text);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Mission Card AI Superpower Tag ─────────────────────────────────────── */
+
+.forge-mission-ai-tag {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 5px;
+  max-width: 100%;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 139, 250, 0.36);
+  background: rgba(124, 92, 255, 0.16);
+  color: #ddd6fe;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.forge-mission-ai-tag svg {
+  color: var(--forge-ai-violet-bright);
+  flex-shrink: 0;
+}
+
+/* ── Inline Supplier Score Pill (Decisions Rows) ────────────────────────── */
+
+.forge-dec-score-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--forge-ai-hairline);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--forge-ai-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-dec-score-pill.is-ok {
+  border-color: var(--forge-ai-teal-border);
+  background: var(--forge-ai-teal-bg);
+  color: var(--forge-ai-teal-text);
+}
+
+.forge-dec-score-pill.is-warn {
+  border-color: var(--forge-ai-amber-border);
+  background: var(--forge-ai-amber-bg);
+  color: var(--forge-ai-amber-text);
+}
+
+.forge-dec-score-pill.is-danger {
+  border-color: var(--forge-ai-danger-border);
+  background: var(--forge-ai-danger-bg);
+  color: var(--forge-ai-danger-text);
+}
+
+/* ── Responsive Rules ───────────────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+  .forge-ai-panel {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .forge-ai-compare {
+    grid-template-columns: 1fr;
+  }
+
+  .forge-ai-tabs {
+    justify-content: flex-start;
+  }
+
+  .forge-ai-gates-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forge-ai-factor-row {
+    grid-template-columns: minmax(90px, 120px) minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .forge-ai-prob-row {
+    grid-template-columns: minmax(84px, 118px) minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .forge-ai-roi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forge-ai-policy-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+/* Keep Decisions primary CTA bar always visible above the fold while scrolling AI math */
+.forge-dec-sheet .forge-dec-actions {
+  position: sticky;
+  bottom: -18px;
+  z-index: 6;
+  padding: 10px 0 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 22, 27, 0) 0%,
+    rgba(20, 22, 27, 0.96) 24%,
+    rgba(20, 22, 27, 0.99) 100%
+  );
+}
+
+/* Keep Shift Scorecard comfortably within 900px desktop height */
+.forge-scorecard-card {
+  gap: 11px;
+  padding: 16px 20px;
+}
+
+.forge-scorecard-day-bar {
+  height: 36px;
+}
+
+/* ── Rich Glass Tooltips, AI Engine Selector & 3-Column Scorecard ── */
+
+.forge-tip-host {
+  position: relative;
+  display: inline-flex;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.forge-tip-host > :first-child {
+  width: 100%;
+}
+
+.forge-tip-bubble {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%) translateY(4px);
+  width: max-content;
+  max-width: 280px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(167, 139, 250, 0.42);
+  background: rgba(12, 16, 25, 0.97);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62);
+  color: #edf1f8;
+  font-size: 11.5px;
+  line-height: 1.42;
+  text-align: left;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 1600;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: opacity 0.12s ease, transform 0.12s ease, visibility 0.12s ease;
+  font-variant-numeric: tabular-nums;
+}
+
+.forge-tip-host.is-bottom .forge-tip-bubble {
+  bottom: auto;
+  top: calc(100% + 10px);
+  transform: translateX(-50%) translateY(-4px);
+}
+
+.forge-tip-host.is-align-left .forge-tip-bubble {
+  left: 0;
+  transform: translateY(4px);
+}
+
+.forge-tip-host.is-bottom.is-align-left .forge-tip-bubble {
+  transform: translateY(-4px);
+}
+
+.forge-tip-host.is-align-right .forge-tip-bubble {
+  left: auto;
+  right: 0;
+  transform: translateY(4px);
+}
+
+.forge-tip-host.is-bottom.is-align-right .forge-tip-bubble {
+  transform: translateY(-4px);
+}
+
+.forge-tip-host:hover > .forge-tip-bubble,
+.forge-tip-host:focus-within > .forge-tip-bubble {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.forge-tip-host.is-align-left:hover > .forge-tip-bubble,
+.forge-tip-host.is-align-left:focus-within > .forge-tip-bubble,
+.forge-tip-host.is-align-right:hover > .forge-tip-bubble,
+.forge-tip-host.is-align-right:focus-within > .forge-tip-bubble {
+  transform: translateY(0);
+}
+
+.forge-tip-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #c4b5fd;
+}
+
+.forge-tip-body {
+  color: #d6dce8;
+  font-weight: 400;
+  white-space: normal;
+}
+
+/* TopBar AI Engine Pill */
+.forge-ai-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(167, 139, 250, 0.36);
+  background: rgba(124, 92, 255, 0.14);
+  color: #ddd6fe;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.forge-ai-mode-pill:hover {
+  background: rgba(124, 92, 255, 0.26);
+  border-color: rgba(167, 139, 250, 0.65);
+}
+
+.forge-ai-mode-pill.is-gemini {
+  border-color: rgba(82, 231, 203, 0.55);
+  background: linear-gradient(135deg, rgba(124, 92, 255, 0.28), rgba(82, 231, 203, 0.18));
+  color: #f0fdf9;
+}
+
+/* Tutorial Final Step — Engine Choice Cards */
+.forge-engine-choice-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.forge-engine-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.forge-engine-card {
+  text-align: left;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.035);
+  color: #eef1f8;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.forge-engine-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.forge-engine-card.is-selected {
+  border-color: #52e7cb;
+  background: rgba(82, 231, 203, 0.1);
+}
+
+.forge-engine-card.is-gemini.is-selected {
+  border-color: #a78bfa;
+  background: rgba(124, 92, 255, 0.16);
+}
+
+.forge-engine-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.forge-engine-card-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.forge-engine-card p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: #b7c0d0;
+}
+
+.forge-engine-key-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11.5px;
+  color: #c4b5fd;
+}
+
+.forge-engine-key-field > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.forge-engine-key-field input {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+  background: rgba(9, 12, 18, 0.85);
+  color: #f4f6fa;
+  font-size: 12.5px;
+}
+
+/* Scorecard 3-Column Comparison & Interactive Hover Cards */
+.forge-hover-hint {
+  margin-left: auto;
+  font-size: 10.5px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #8f9bb0;
+}
+
+.forge-scorecard-day {
+  cursor: help;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.forge-scorecard-day:hover,
+.forge-scorecard-day:focus-visible {
+  border-color: rgba(82, 231, 203, 0.48);
+  background: rgba(82, 231, 203, 0.08);
+  outline: none;
+}
+
+.forge-ai-roi-stat.is-interactive {
+  cursor: help;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.forge-ai-roi-stat.is-interactive:hover,
+.forge-ai-roi-stat.is-interactive:focus-visible {
+  border-color: rgba(167, 139, 250, 0.55);
+  background: rgba(124, 92, 255, 0.12);
+  outline: none;
+}
+
+.forge-roi-stat-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.forge-ai-roi-highlights {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.forge-ai-roi-highlights li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 12px;
+  color: #dce2ee;
+}
+
+.forge-scorecard-compare-grid.is-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.forge-scorecard-compare-box {
+  cursor: help;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.forge-scorecard-compare-box.is-naive {
+  border-color: rgba(239, 82, 82, 0.34);
+  background: rgba(239, 82, 82, 0.07);
+}
+
+.forge-scorecard-compare-box.is-guided {
+  border-color: rgba(82, 231, 203, 0.36);
+  background: rgba(82, 231, 203, 0.06);
+}
+
+.forge-scorecard-compare-box.is-auto {
+  border-color: rgba(167, 139, 250, 0.36);
+  background: rgba(124, 92, 255, 0.08);
+}
+
+.forge-scorecard-compare-box small {
+  font-size: 11px;
+  line-height: 1.32;
+  color: #9ba5b8;
+}
+
+.forge-compare-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.forge-compare-role.is-danger {
+  color: #ff9494;
+}
+
+.forge-compare-role.is-violet {
+  color: #c4b5fd;
+}
+
+.forge-compare-diff-note {
+  margin-top: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(167, 139, 250, 0.32);
+  background: rgba(124, 92, 255, 0.1);
+  color: #e4dcff;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.forge-compare-diff-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #c4b5fd;
+}
+
+@media (max-width: 760px) {
+  .forge-engine-grid,
+  .forge-scorecard-compare-grid.is-three {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Prevent TopBar overlap at 1440px with AI Engine pill added */
+@media (max-width: 1560px) {
+  .forge-header {
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .forge-header-left {
+    gap: 10px;
+  }
+  .forge-brand {
+    font-size: 18px;
+  }
+  .forge-nav {
+    gap: 2px;
+  }
+  .forge-nav-btn {
+    padding: 0 7px;
+    font-size: 12.5px;
+  }
+  .forge-header-right {
+    gap: 6px;
+  }
+  .forge-scenario-btn {
+    padding: 0 8px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .forge-scenario-name {
+    max-width: 112px;
+  }
+  .forge-ai-mode-pill,
+  .forge-status-pill {
+    padding: 0 8px;
+    font-size: 11.5px;
+  }
+  .forge-clock {
+    font-size: 11.5px;
+  }
+  .forge-stop-btn {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}

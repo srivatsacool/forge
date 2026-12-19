@@ -1,0 +1,25 @@
+# Local PostgreSQL service for concurrent Step 8+ verification (loopback only, synthetic data).
+# Usage:
+#   docker compose -f server/compose.yaml up -d
+#   $env:FORGE_DATABASE_URL = "postgresql+psycopg://forge:forge-local-demo@127.0.0.1:5432/forge"
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: forge-postgres-local
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${FORGE_PG_DB:-forge}
+      POSTGRES_USER: ${FORGE_PG_USER:-forge}
+      POSTGRES_PASSWORD: ${FORGE_PG_PASSWORD:-forge-local-demo}
+    ports:
+      - "127.0.0.1:${FORGE_PG_PORT:-5432}:5432"
+    volumes:
+      - forge_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${FORGE_PG_USER:-forge} -d ${FORGE_PG_DB:-forge}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  forge_pgdata:

@@ -1,0 +1,34 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local Secrets & Environment Files (NEVER commit)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Python Backend Runtime & Virtualenvs
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+server/data/
+
+# Local Tool Caches & Artifacts
+.cache/
+.orca-tasks/
+.impeccable/
+*.cany
+test-results/
+playwright-report/
+*.log
+
+# Heavy Video Renders & Local Machine Reports
+brag-output/
+reports/

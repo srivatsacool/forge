@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "bomPaise": 580800,
+  "bearing": {
+    "winner": "axismotion",
+    "packs": 120,
+    "cost": 2880000,
+    "available": 17120000,
+    "receipts": 1
+  },
+  "steel": {
+    "winner": "alloybridge",
+    "packs": 60,
+    "cost": 3240000,
+    "preferred": 3660000,
+    "savings": 420000,
+    "late": 2760000,
+    "requiresReview": true
+  },
+  "film": {
+    "winner": "wrapnest",
+    "packs": 3,
+    "needed": 400000,
+    "short": 240000,
+    "remaining": 60000,
+    "premiumPreferred": 15000,
+    "premiumCheapest": 60000,
+    "branches": [
+      {
+        "id": "A",
+        "supplierId": "polytrail",
+        "cost": 315000,
+        "dailyShipped": [
+          20,
+          20,
+          0,
+          0,
+          20
+        ],
+        "wip": 40,
+        "shipped": 60,
+        "lostShifts": 2
+      },
+      {
+        "id": "B",
+        "supplierId": "wrapnest",
+        "cost": 375000,
+        "dailyShipped": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "wip": 0,
+        "shipped": 100,
+        "lostShifts": 0
+      },
+      {
+        "id": "C",
+        "supplierId": "wrapnest",
+        "cost": 375000,
+        "dailyShipped": [
+          20,
+          20,
+          0,
+          20,
+          20
+        ],
+        "wip": 20,
+        "shipped": 80,
+        "lostShifts": 1
+      }
+    ]
+  },
+  "gasket": {
+    "newOrders": 0,
+    "avoided": 480000
+  },
+  "paint": {
+    "litres": {
+      "packs": 1,
+      "cost": 600000,
+      "remaining": 10000
+    },
+    "drums": {
+      "packs": 0,
+      "opening": 800000
+    }
+  }
+}

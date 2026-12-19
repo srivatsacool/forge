@@ -1,0 +1,71 @@
+.inventory-fallback {
+  background: #18191d;
+  color: #f7f8fa;
+  min-height: 100dvh;
+  font:
+    500 clamp(14px, 1vw, 19px)/1.5 "Inter Variable",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.inventory-fallback header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 12px 3%;
+  border-bottom: 1px solid #494b52;
+}
+.inventory-fallback strong {
+  font-size: 1.6em;
+  font-weight: 850;
+}
+.inventory-fallback time {
+  margin-left: auto;
+}
+.inventory-fallback main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 2% 4%;
+}
+.inventory-fallback h1 {
+  font-size: 2em;
+}
+.inventory-fallback p {
+  color: #52e7cb;
+}
+.inventory-scroll {
+  overflow: auto;
+}
+.inventory-fallback table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: right;
+  white-space: nowrap;
+}
+.inventory-fallback th,
+.inventory-fallback td {
+  padding: 0.65em;
+  border-bottom: 1px solid #45464b;
+}
+.inventory-fallback th:first-child {
+  text-align: left;
+}
+.inventory-fallback button {
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  font-weight: 680;
+  cursor: pointer;
+  padding: 4px;
+}
+.inventory-fallback button:focus-visible {
+  outline: 3px solid #ff7900;
+}
+.inventory-fallback tr[aria-selected="true"] {
+  background: #333439;
+  box-shadow: inset 4px 0 #ff7900;
+}
+.inventory-fallback .attention {
+  color: #ffb629;
+}
