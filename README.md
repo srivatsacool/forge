@@ -22,10 +22,20 @@
 ---
 
 <p align="center">
-  <img src="docs/images/decision-llm-vs-genai.jpg" alt="GenAI vs Decision LLM in FORGE" width="100%" />
+  <a href="docs/videos/brag.mp4">
+    <img src="docs/images/brag-preview.gif" alt="FORGE — 3D Procurement Simulator & Decision LLM Launch Video Preview" width="100%" />
+  </a>
+  <br />
+  <sub>
+    ▶ <strong>Auto-playing highlight reel</strong> · Click above to watch the <a href="docs/videos/brag.mp4">full 1920×1080 HD video with sound (44s)</a>
+  </sub>
 </p>
 
 ## Why a Decision LLM — Not a Chatbot?
+
+<p align="center">
+  <img src="docs/images/decision-llm-vs-genai.jpg" alt="GenAI vs Decision LLM in FORGE" width="100%" />
+</p>
 
 Traditional Generative AI (GenAI) streams free-form text tokens. High-stakes procurement requires **deterministic, auditable math paired with structured, closed-set model judgments**.
 
@@ -171,7 +181,7 @@ forge/
 │   └── public/                 # Local 3D GLB assets, SVG mark, _headers security policy
 ├── server/                     # Optional Python FastAPI companion backend
 ├── tests/                      # Vitest simulation, contract, regression & viewport suites
-├── docs/                       # HD visuals, operator demo walkthrough & Phase 2 roadmap
+├── docs/                       # HD visuals, launch video, demo walkthrough & Phase 2 roadmap
 ├── .github/workflows/          # GitHub Actions CI & Cloudflare Workers CD
 └── wrangler.jsonc              # Cloudflare Workers + Static Assets + custom domain config
 ```
